@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+npm-debug.*
+*.orig.*
+web-build/
+
+# Environment variables - NEVER commit this file
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
